@@ -19,7 +19,7 @@
         "Md Abid Hassan Mitul",
         "Md Munjure Mowla"
       ],
-      "link": "",
+      "link": "https://doi.org/10.1109/IC4ME247184.2019.9036505",
       "abstract": "This research evaluates the SINR coverage probability of a distributed D2D method that dynamically switches between mmWave and microwave bands based on line-of-sight availability, outperforming standalone deployments."
     },
     {
@@ -29,6 +29,7 @@
         "Md Abid Hassan Mitul",
         "Md Munjure Mowla"
       ],
+      "link": "https://doi.org/10.1109/ICECTE48615.2019.9303542",
       "abstract": "This study evaluates how various network parameters and operational criteria impact the energy efficiency of multi-band cellular networks underlaid with D2D communications."
     },
     {
@@ -38,15 +39,18 @@
         "Md Abid Hassan Mitul",
         "Md Munjure Mowla"
       ],
+      "link": "https://doi.org/10.1109/ICECTE48615.2019.9303571",
       "abstract": "This research evaluates a cooperative CSI feedback scheme utilizing D2D communication for FDD massive MIMO systems, demonstrating superior sum-rate performance and reduced delay compared to conventional feedback methods."
     },
     {
       "title": "Congestion-Coupled Communication Delay Modeling in High-Density Textile SCADA Networks: A Continuous-Time Markov Chain and M/M/c/K Queueing Analysis",
-      "venue": "ICERIE 2027",
+      "venue": "Preprints.org (preprint) · ICERIE 2027",
+      "date": "2026-12-01",
       "authors": [
         "Md Abid Hassan Mitul",
         "Most Nasrin Akhter"
       ],
+      "link": "https://doi.org/10.20944/preprints202612.0119.v1",
       "abstract": "This study develops a stochastic framework utilizing a three-state Continuous-Time Markov Chain and an M/M/c/K queueing model to analyze task arrivals and model non-linear communication delays under high-density textile SCADA network congestion."
     },
     {
